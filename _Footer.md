@@ -1,1 +1,1 @@
-[English]() | [中文]()
+[English](https://github.com/chenBingX/SuperTextView/wiki) | [中文](https://github.com/chenBingX/SuperTextView/wiki/%E9%A6%96%E9%A1%B5)
