@@ -151,9 +151,9 @@ The adaptation of any three-party image loading framework can be done in two sim
 > ps：Each **item** in the above image is a **SuperTextView** implementation.
 
 
-### Fill the picture with RoundCorner and border
+### Fill the picture with RoundCorner and Border
 
-Refer to the RoundCorner and Border section. 
+Refer to the [RoundCorner](https://github.com/chenBingX/SuperTextView/wiki/Round-Corner) and [Border](https://github.com/chenBingX/SuperTextView/wiki/View-Border) section. 
 
 When using **Drawable 1** as the background to display the image, the configuration for the fillet and border will also apply to **Drawable 1**.  
 
