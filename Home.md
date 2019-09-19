@@ -1,22 +1,24 @@
 
-<img src="https://raw.githubusercontent.com/chenBingX/img/master/stv/SuperTextViewyuan.png" width=230 height=230 align=right alt="SuperTextView">
+<img src="https://raw.githubusercontent.com/chenBingX/img/master/stv/STV_icon.png" width=230 height=230 align=right alt="SuperTextView">
 
-Hi, developer, welcome to **SuperTextView**! Thank you and tens of thousands of **Android** developers trust 😘  
+Hi，Developer，Welcome to use **SuperTextView** ！
 
-In the past, **SuperTextView** has been used in various types of commercial apps after several iterations and hundreds of **commit**s, and has withstood the test of tens of millions of days.
+Thank you and tens of thousands of Android developers for  your trust in me 😘。
 
-Believe that **SuperTextView** can also bring you a development experience and help you build or improve more beautiful applications.
+**SuperTextView** is different in that it is just a simple view element, but not just a view.
 
-If you are using **SuperTextView** for the first time, this document will explain to you in detail every feature of **SuperTextView** so that you can get started quickly.
+It's alive and dynamic, with powerful embedded logic that continues to provide you with rich but exceptionally simple development support.
 
-If you are **SuperTextView** old powder, you may find some convenient features that have not been covered before through this document.  
+**SuperTextView** saves you from complex rendering logic. A simple **API** method call, the dazzling rendering effects are instantly available.
+
+You just enjoy the amazing visual effects you have written, and the rest will be handed over to **SuperTextView**.
 
 
 [ 📲 Click on the link to download the experience **Demo**](https://raw.githubusercontent.com/chenBingX/img/master/%E5%85%B6%E5%AE%83%E6%96%87%E4%BB%B6/STVDemo.apk)  
 
-|One|Two|Three|
-|:---:|:---:|:---:|
-|![](https://raw.githubusercontent.com/chenBingX/img/master/stv/stv演示1.gif)|![](https://raw.githubusercontent.com/chenBingX/img/master/stv/stv演示2.gif)|![](https://raw.githubusercontent.com/chenBingX/img/master/stv/stv演示3.gif)|
+|||||
+|:---:|:---:|:---:|:---:|
+|![](https://raw.githubusercontent.com/chenBingX/img/master/stv/stv_page1.gif)|![](https://raw.githubusercontent.com/chenBingX/img/master/stv/stv_page2.gif)|![](https://raw.githubusercontent.com/chenBingX/img/master/stv/stv_page3.gif)|![](https://raw.githubusercontent.com/chenBingX/img/master/stv/stv_page4.gif)|
 
 # How to start SuperTextView ？ 
 
