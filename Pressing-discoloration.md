@@ -24,7 +24,7 @@
   stv.setPressTextColor(SuperTextView.NO_COLOR);
   ```
 
-  - If you want to cancel the PressingDiscolorationEffect of the background, just set `PressBgColor` to a transparent color, `Color.TRANSPARENT`.
+  - If you want to cancel the PressingDiscolorationEffect of the background, just set `PressBgColor` to a transparent color, `SuperTextView.NO_COLOR`.
 
   
   - If you want to cancel the PressingDiscolorationEffect of the text, just set `PressTextColor` to `SuperTextView.NO_COLOR`.
